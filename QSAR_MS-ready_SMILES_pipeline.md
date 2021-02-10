@@ -13,9 +13,7 @@
 
 
 **QSAR-ready structure curation workflow in Fourches et al. 2010:**
-![image](images/fourches_pipeline.png){:height="36px" width="36px"}
 <img src="images/fourches_pipeline.png" width="50%" />
-<img src="images/fourches_pipeline.png" width="100" />
 
 **QSAR-ready standardization workflow Gadaleta et al. 2018:**
 ![image](images/gadaleta_pipeline.png))
@@ -51,14 +49,14 @@
 + input is a list of InChI
 + uses Chemicaltoolbox tools (OpenBabel) and custom scripts
 
-![image](images/umsa_pipeline.png)
+<img src="images/umsa_pipeline" width="65%" />
 
 **1. Removal of stereospecificity, netralization**
 + *Compound conversion* from Chemicaltoolbox: InChI->InChI conversion
 + conversion to InChI enables removal of stereospecificity, isotopes and neutralization of compounds
 + checked options (others left default):
 
-![image](images/compound_conversion1.png)
+<img src="images/compound_conversion1.png" width="60%" />
 
 **2. Generate canonical SMILES**
 + *Compound conversion* from Chemicaltoolbox: InChI->canonical SMILES (can)
