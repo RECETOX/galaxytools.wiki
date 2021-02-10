@@ -13,7 +13,9 @@
 
 
 **QSAR-ready structure curation workflow in Fourches et al. 2010:**
-![image](images/fourches_pipeline.png){width=50%}
+![image](images/fourches_pipeline.png){:height="36px" width="36px"}
+<img src="images/fourches_pipeline.png" width="50%" />
+<img src="images/fourches_pipeline.png" width="100" />
 
 **QSAR-ready standardization workflow Gadaleta et al. 2018:**
 ![image](images/gadaleta_pipeline.png))
