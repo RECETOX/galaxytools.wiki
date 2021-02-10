@@ -56,7 +56,7 @@
 + conversion to InChI enables removal of stereospecificity, isotopes and neutralization of compounds
 + checked options (others left default):
 
-![image](uploads/compound_conversion1.png)
+![image](images/compound_conversion1.png)
 
 **2. Generate canonical SMILES**
 + *Compound conversion* from Chemicaltoolbox: InChI->canonical SMILES (can)
