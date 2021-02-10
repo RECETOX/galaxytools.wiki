@@ -49,14 +49,14 @@
 + input is a list of InChI
 + uses Chemicaltoolbox tools (OpenBabel) and custom scripts
 
-<img src="images/umsa_pipeline" width="65%" />
+<img src="images/umsa_pipeline.png" width="65%" />
 
 **1. Removal of stereospecificity, netralization**
 + *Compound conversion* from Chemicaltoolbox: InChI->InChI conversion
 + conversion to InChI enables removal of stereospecificity, isotopes and neutralization of compounds
 + checked options (others left default):
 
-<img src="images/compound_conversion1.png" width="60%" />
+<img src="images/compound_conversion1.png" width="50%" />
 
 **2. Generate canonical SMILES**
 + *Compound conversion* from Chemicaltoolbox: InChI->canonical SMILES (can)
